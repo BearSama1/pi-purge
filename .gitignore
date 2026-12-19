@@ -1,0 +1,4 @@
+node_modules/
+*.pi-purge-tmp
+.DS_Store
+Thumbs.db
