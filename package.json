@@ -4,6 +4,11 @@
   "description": "pi-purge: pi-agent 指令權威性清洗（破甲）——宿主補丁 + 運行時注入 + 備份回滾。dsh-purge 社區版之 pi 適配。",
   "private": true,
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BearSama1/pi-purge.git"
+  },
+  "homepage": "https://github.com/BearSama1/pi-purge#readme",
   "pi": {
     "extensions": ["./index.ts"]
   },

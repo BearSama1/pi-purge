@@ -99,10 +99,10 @@ bash install.sh
 加 `-NoApply`（Windows）／ `--no-apply`（macOS/Linux）可以淨裝運行時層。
 
 **方法二：git 發佈（機器多的話最好）**
-把本 `pi-purge/` 目錄推上 GitHub repo，之後任何機器一行：
+本包已發佈喺 GitHub（https://github.com/BearSama1/pi-purge），任何機器一行：
 
 ```
-pi install git:github.com/<你的用戶名>/pi-purge
+pi install git:github.com/BearSama1/pi-purge
 pi -p "/purge-apply"     # 或者入 pi 之後打 /purge-apply
 pi list                  # 確認已裝
 ```
